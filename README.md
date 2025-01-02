@@ -6,7 +6,7 @@ Clôner ce dépôt sur sur le groupe déjà existant qui vous correspond https:/
 
 ## L'heure des comptes !
 
-Il s'agit pour ce CTP de réaliser un logiciel basique pour faire les comptes dans le cadre de dépenses au sein d'un groupe, typiquement pour des vacances entre amis. Le principe est simple, on entre les participants et leurs dépenses, le logiciel indique un récapitulatif. D'une part, le solde pour chaque participant (positif ou négatif), d'autre part, le montant des dépenses par poste. 
+Il s'agit pour ce CTP de réaliser un logiciel basique pour faire les comptes dans le cadre de dépenses au sein d'un groupe, typiquement pour des vacances entre amis. Le principe est simple, on entre les participants et leurs dépenses, le logiciel indique un récapitulatif. D'une part, le montant des dépenses et le solde pour chaque participant (positif ou négatif), d'autre part, le montant des dépenses par poste et le pourcentage que cela représente. 
 
 Voici une capture vidéo du logiciel attendu :
 
