@@ -23,7 +23,6 @@ public class SampleView extends Application{
     @Override
     public void start(Stage primaryStage) {
 	
-      	VBox participantsBox;
 	TextField nameField;
 	TextField priceField;
 	TextArea posteArea;

@@ -6,7 +6,7 @@ Clôner ce dépôt sur sur le groupe déjà existant qui vous correspond https:/
 
 ## L'heure des comptes !
 
-Il s'agit pour ce CTP de réaliser un logiciel basique pour faire les comptes dans le cadre de dépenses au sein d'un groupe, typiquement pour des vacances entre amis. Le principe est simple, on entre les participants et leurs dépenses, le logiciel indique un récapitulatif. D'une part, le montant des dépenses et le solde pour chaque participant (positif ou négatif), d'autre part, le montant des dépenses par poste et le pourcentage que cela représente. 
+Il s'agit pour ce CTP de réaliser un logiciel basique pour faire les comptes dans le cadre de dépenses au sein d'un groupe, typiquement pour des vacances entre amis. Le principe est simple, on entre les participants et leurs dépenses, le logiciel indique un récapitulatif. D'une part, le montant des dépenses et le solde pour chaque participant (positif ou négatif), d'autre part, le montant des dépenses par poste et le pourcentage que cela représente.
 
 Voici une capture vidéo du logiciel attendu :
 
@@ -15,7 +15,6 @@ Voici une capture vidéo du logiciel attendu :
 On considérera que les postes de dépenses sont fixés : Transport, Restauration, Hébergement, Loisirs et Autres.
 
 On remarquera : 
-
 - qu'on peut ajouter des dépenses en faisant entrée dans le champ de saisie du montant ou en appuyant sur le bouton **Ajouter**
 - que chaque champ est requis pour pouvoir ajouter une dépense, dans ce prototype, on considérera que l'utilisateur les remplira systématiquement et avec des valeurs du bon type
 - qu'on considérera que chaque participant compte pour une part, on ne se préoccupe pas ici de gérer le cas d'un couple ou d'une famille
@@ -25,7 +24,12 @@ On remarquera :
 
 <a>![](boucle_tdd.png)</a>
 
-- Le **modèle** sera à faire **en TDD** (commit à chaque étape, création du test compris)
+- Le **modèle** sera à faire **en TDD** (commit à chaque étape, création du test compris) et devra :
+  - pouvoir prendre en compte les participations de chacun aux dépenses
+  - restituer la somme totale des dépenses
+  - restituer le somme et le pourcentage des participations par poste
+  - restituer la somme des participations par participant
+  - calculer le solde pour chaque participant
 - L'**architecture** devra respecter le patron **MVC**, chaque vue sur le modèle étant un objet qui l'observe. À cette fin, on vous rappelle que vous pouvez recourir à la couche abstraite Observable/ Observer fournie dans ce dépôt.
 - L'**ensemble du code** devra être aussi *propre* que possible (**clean code**), vous pouvez recourir à des outils d'analyse statique.
 - Votre **dépôt** devra être propre et structuré, n'oubliez pas de *push* !
