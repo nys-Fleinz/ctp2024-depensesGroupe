@@ -18,26 +18,27 @@ public class SampleView extends Application {
 
     @Override
     public void start(Stage primaryStage) {
-        TextField nameField;
+        ComboBox<String> choixNom;
         TextField priceField;
         TextArea posteArea;
         TextArea partArea;
         ComboBox<String> choixPoste;
+        Label totalFrais;
 
         GridPane grid = new GridPane();
         grid.setHgap(10);
         grid.setVgap(10);
         grid.setPadding(new Insets(25, 25, 25, 25));
 
-        nameField = new TextField("");
-        nameField.setMinSize(10, 30);
+        choixNom = new ComboBox<>();
+        choixNom.getItems().addAll("Alice", "Bob", "Camille");
         grid.add(new Label("Participant : "), 0, 0);
-        grid.add(nameField, 0, 1);
+        grid.add(choixNom, 0, 1);
 
         choixPoste = new ComboBox<>();
         choixPoste.getItems().addAll("A", "B", "C");
         grid.add(new Label("Poste : "), 1, 0);
-        grid.add(choixPoste, 1, 1);
+        grid.add(choixPoste, 1, 1);	
 
         priceField = new TextField("");
         priceField.setMinSize(10, 30);
@@ -55,7 +56,8 @@ public class SampleView extends Application {
         partArea.setPrefSize(350, 100);
         partArea.setEditable(false);
 
-        VBox mainBox = new VBox(grid, new HBox(posteArea, partArea));
+        totalFrais = new Label("Total des frais : " + String.format("%.2f", 123.456));
+        VBox mainBox = new VBox(grid, new HBox(posteArea, partArea), totalFrais);
         primaryStage.setScene(new Scene(mainBox));
 
         primaryStage.setMinHeight(400);

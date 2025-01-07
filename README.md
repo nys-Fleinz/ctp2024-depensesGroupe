@@ -20,14 +20,10 @@ Voici une capture vidéo du logiciel attendu :
 On considérera que les postes de dépenses sont fixés : Transport, Restauration, Hébergement, Loisirs et Autres.
 
 On remarquera :
-
-- qu'on peut ajouter des dépenses en faisant entrée dans le champ de saisie du montant ou en appuyant sur le bouton **Ajouter**
-- que chaque champ est requis pour pouvoir ajouter une dépense, dans ce prototype, on considérera que l'utilisateur les
-  remplira systématiquement et avec des valeurs du bon type
-- qu'on considérera que chaque participant compte pour une part, on ne se préoccupe pas ici de gérer le cas d'un couple
-  ou d'une famille
-- que pour qu'un participant soit intégré dans les comptes, il faut au moins qu'il couvre une dépense. Si on veut
-  intégrer un participant qui n'aurait couvert aucune dépense, il faut lui attribuer une dépense de 0 sur un poste.
+- qu'il y a d'abord une phase d'ajout des participants puis une seconde pour les dépenses
+- qu'on peut ajouter des dépenses en faisant entrée dans le champ de saisie du montant ou en appuyant sur le bouton **Ajouter** (idem pour les participants avec **+**)
+- que chaque champ est requis pour pouvoir ajouter une dépense, dans ce prototype, on considérera que l'utilisateur les remplira systématiquement et avec des valeurs du bon type
+- qu'on considérera que chaque participant compte pour une part, on ne se préoccupe pas ici de gérer le cas d'un couple ou d'une famille
 
 ## Attendus
 
