@@ -21,8 +21,7 @@ On considérera que les postes de dépenses sont fixés : Transport, Restauratio
 
 On remarquera :
 
-- qu'on peut ajouter des dépenses en faisant entrée dans le champ de saisie du montant ou en appuyant sur le bouton *
-  *Ajouter**
+- qu'on peut ajouter des dépenses en faisant entrée dans le champ de saisie du montant ou en appuyant sur le bouton **Ajouter**
 - que chaque champ est requis pour pouvoir ajouter une dépense, dans ce prototype, on considérera que l'utilisateur les
   remplira systématiquement et avec des valeurs du bon type
 - qu'on considérera que chaque participant compte pour une part, on ne se préoccupe pas ici de gérer le cas d'un couple
@@ -48,12 +47,12 @@ On remarquera :
 
 ## Ressources
 
-Durant ce CTP, vous pouvez consultez vos autres TP, la documentation, le cours et utiliser votre IDE avec ses
+Durant ce CTP, vous pouvez consulter vos autres TP, la documentation, le cours et utiliser votre IDE avec ses
 extensions.
-Interdiction formelle de communication ou de transfert de fichiers sous peine de sanction importante.
+Interdiction formelle de communication, dans la salle comme à distance, avec toute autre personne que vos enseignants, sous peine de sanction importante.
 À noter que tout départ avant la fin du temps imparti devra être signalé à l'enseignant présent.
 
 Le dépôt contient une classe d'exemple contenant le code javaFX qui pourra vous servir pour la partie graphique (on ne
 cherche pas ici à évaluer vos compétences en javaFX). Bien entendu, il s'agit d'adapter et restructurer ce code comme il
 convient dans votre logiciel, notamment pour prendre en compte les différentes vues présentes dans l'application.
-
+Le pom.xml est configuré pour que la commande *mvn javafx:run* lance l'exemple fourni (vous pouvez bien sûr changer cette configuration).
