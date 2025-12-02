@@ -35,10 +35,8 @@ On remarquera :
     - restituer le somme et le pourcentage des participations par poste
     - restituer la somme des participations par participant
     - calculer le solde pour chaque participant
-- L'**architecture** devra respecter le patron **MVC**, chaque vue sur le modèle étant un objet qui l'observe. À cette
-  fin, on vous rappelle que vous pouvez recourir à la couche abstraite Observable/ Observer fournie dans ce dépôt.
-- L'**ensemble du code** devra être aussi *propre* que possible (**clean code**), vous pouvez recourir à des outils
-  d'analyse statique.
+- L'**architecture** devra respecter le patron **MVC**, chaque vue sur le modèle étant un objet qui l'observe.
+- L'**ensemble du code** devra être aussi *propre* que possible (**clean code**), vous pouvez recourir à des outils d'analyse statique. Une attention particulière sera à mettre sur les principes SOLID.
 - Votre **dépôt** devra être propre et structuré, n'oubliez pas de *push* !
 
 ## Ressources
