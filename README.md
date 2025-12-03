@@ -1,5 +1,8 @@
 # R3.04, Qualité de Développement, Contrôle TP du 8 janvier 2025
 
+*Conditions : documents autorisés, session et extensions autorisés, échange de fichiers et communication interdits (y compris par ordinateur, que ce soit avec un humain ou un agent conversatinnel)*
+
+
 Clôner ce dépôt sur le groupe déjà existant qui vous
 correspond https://gitlab.univ-lille.fr/iut-info/r3.04/2024-2025/groupe-x/nom-prenom où x est la lettre de votre groupe et où
 nom et prenom sont les vôtres.
