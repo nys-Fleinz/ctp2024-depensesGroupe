@@ -1,4 +1,4 @@
-package fr.univlille.iut.r304.comptes;
+package fr.univlille.iut.r304.comptes.view;
 
 import javafx.application.Application;
 import javafx.geometry.Insets;
