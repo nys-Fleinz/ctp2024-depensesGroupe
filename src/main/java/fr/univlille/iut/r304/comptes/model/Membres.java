@@ -14,6 +14,10 @@ public class Membres {
         liste.add(nom);
     }
 
+    public void ajouterMembre(List<String> noms) {
+        liste.addAll(noms);
+    }
+
     public void enleverMembre(String nom) {
         liste.remove(nom);
     }
