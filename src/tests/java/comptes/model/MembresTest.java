@@ -11,6 +11,6 @@ public class MembresTest {
     @Test
     void liste_est_vide() {
         Membres membres = new Membres();
-        assertTrue(membres.liste.isEmpty());
+        assertTrue(membres.getListe().isEmpty());
     }
 }
