@@ -1,9 +1,10 @@
 package fr.univlille.iut.r304.comptes.model;
 
 import java.util.ArrayList;
+import java.util.List;
 
 public class Membres {
-    private ArrayList<String> liste;
+    private List<String> liste;
 
     public Membres(){
         liste = new ArrayList<>();
@@ -13,7 +14,7 @@ public class Membres {
         liste.add(nom);
     }
 
-    public ArrayList<String> getListe() {
-        return liste;
+    public List<String> getListe() {
+        return new ArrayList<>(liste);
     }
 }
