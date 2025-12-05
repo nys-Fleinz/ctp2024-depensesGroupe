@@ -13,4 +13,11 @@ public class MembresTest {
         Membres membres = new Membres();
         assertTrue(membres.getListe().isEmpty());
     }
+
+    @Test
+    void ajout_membre() {
+        Membres membres = new Membres();
+        membres.ajouterMembre("Alice");
+        assertTrue(membres.getListe().contains("Alice"));
+    }
 }
