@@ -4,7 +4,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class Membres {
-    private List<String> liste;
+    private final List<String> liste;
 
     public Membres(){
         liste = new ArrayList<>();

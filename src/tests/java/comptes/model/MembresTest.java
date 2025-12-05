@@ -5,6 +5,8 @@ import fr.univlille.iut.r304.comptes.model.Membres;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 
+import java.util.ArrayList;
+
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 public class MembresTest {
@@ -24,6 +26,14 @@ public class MembresTest {
     void ajout_membre() {
         membres.ajouterMembre("Alice");
         assertTrue(membres.getListe().contains("Alice"));
+    }
+
+    @Test
+    void ajouts_plusieurs_membres() {
+        ArrayList<String> liste = new ArrayList<>();
+        liste.add("Alice");
+        liste.add("Bob");
+        membres.ajouterMembre(liste);
     }
 
     @Test
