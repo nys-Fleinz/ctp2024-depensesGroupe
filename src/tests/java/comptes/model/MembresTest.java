@@ -34,6 +34,8 @@ public class MembresTest {
         liste.add("Alice");
         liste.add("Bob");
         membres.ajouterMembre(liste);
+        assertTrue(membres.getListe().contains("Alice"));
+        assertTrue(membres.getListe().contains("Bob"));
     }
 
     @Test
