@@ -9,6 +9,10 @@ public class Membres {
         liste = new ArrayList<>();
     }
 
+    public void ajouterMembre(String nom) {
+        liste.add(nom);
+    }
+
     public ArrayList<String> getListe() {
         return liste;
     }
