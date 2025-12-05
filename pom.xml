@@ -20,7 +20,7 @@
                 <artifactId>javafx-maven-plugin</artifactId>
                 <version>0.0.4</version>
                 <configuration>
-                    <mainClass>fr.univlille.iut.r304.comptes.view.SampleView</mainClass>
+                    <mainClass>fr.univlille.iut.r304.comptes.App</mainClass>
                 </configuration>
             </plugin>
         </plugins>

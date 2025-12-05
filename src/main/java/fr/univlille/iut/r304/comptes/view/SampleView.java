@@ -10,21 +10,17 @@ import javafx.scene.layout.VBox;
 import javafx.stage.Stage;
 
 
-public class SampleView extends Application {
+public class SampleView extends VBox {
 
-    public static void main(String[] args) {
-        launch(args);
-    }
+    ComboBox<String> choixNom;
+    TextField priceField;
+    TextArea posteArea;
+    TextArea partArea;
+    ComboBox<String> choixPoste;
+    Label totalFrais;
 
-    @Override
-    public void start(Stage primaryStage) {
-        ComboBox<String> choixNom;
-        TextField priceField;
-        TextArea posteArea;
-        TextArea partArea;
-        ComboBox<String> choixPoste;
-        Label totalFrais;
 
+    public void SampleView(Stage primaryStage) {
         GridPane grid = new GridPane();
         grid.setHgap(10);
         grid.setVgap(10);
@@ -65,4 +61,6 @@ public class SampleView extends Application {
         primaryStage.setTitle("Faisons les comptes");
         primaryStage.show();
     }
+
+    /*** GETTERS ***/
 }
