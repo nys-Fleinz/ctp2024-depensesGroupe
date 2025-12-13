@@ -7,13 +7,12 @@ import javafx.scene.control.Label;
 import javafx.scene.control.TextArea;
 import javafx.scene.control.TextField;
 import javafx.scene.layout.VBox;
-import javafx.stage.Stage;
 
 public class MembresView extends VBox {
-    Button ajoutMembre;
-    Button confirmer;
-    TextField nom;
-    TextArea membres;
+    final Button ajoutMembre;
+    final Button confirmer;
+    final TextField nom;
+    final TextArea membres;
 
     public MembresView() {
         Label label = new Label("Membres");
@@ -22,24 +21,19 @@ public class MembresView extends VBox {
         confirmer = new Button("Confirmer");
         membres = new TextArea();
         membres.setEditable(false);
-        this.setPrefSize(350, 400);
+
         this.getChildren().addAll(label, nom, ajoutMembre, confirmer, membres);
     }
 
-    public String getAreaMembresContent() {
-        return membres.getText();
-    }
-
-    public void setAreaMembresContent(String content) {
-        membres.setText(content);
-    }
 
     public void ajouterMembre(String membre) {
         membres.appendText(membre+"\n");
+        clearNom();
     }
 
     public void setActionAjouter(EventHandler<ActionEvent> action) {
         ajoutMembre.setOnAction(action);
+        nom.setOnAction(action);
     }
 
     public void setActionConfirmer(EventHandler<ActionEvent> action) {

@@ -2,16 +2,16 @@ package fr.univlille.iut.r304.comptes.model;
 
 import java.util.List;
 
-public class Participant<E extends Depensable> {
+public class Participant {
     private final String nom;
-    private final List<E> depensesTotales;
+    private final List<Depense> depensesTotales;
 
     public Participant(String nom) {
         this.nom = nom;
         this.depensesTotales = new java.util.ArrayList<>();
     }
 
-    public void ajouterDepense(E depense) {
+    public void ajouterDepense(Depense depense) {
         this.depensesTotales.add(depense);
     }
 
@@ -19,13 +19,13 @@ public class Participant<E extends Depensable> {
 
     public double getMontantTotal() {
         double total = 0;
-        for(E depense : depensesTotales) {
-            total += depense.getMontant();
+        for(Depense depense : depensesTotales) {
+            total = total + depense.getMontant();
         }
         return total;
     }
 
-    public List<E> getDepensesTotales() {
+    public List<Depense> getDepensesTotales() {
         return depensesTotales;
     }
 }

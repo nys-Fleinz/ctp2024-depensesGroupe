@@ -1,7 +1,6 @@
 package comptes.model;
 
 
-import fr.univlille.iut.r304.comptes.model.Depensable;
 import fr.univlille.iut.r304.comptes.model.GestionComptes;
 import fr.univlille.iut.r304.comptes.model.Participant;
 import org.junit.jupiter.api.BeforeEach;

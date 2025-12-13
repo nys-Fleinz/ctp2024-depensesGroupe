@@ -1,6 +1,6 @@
 package fr.univlille.iut.r304.comptes.model;
 
-public class Depense implements Depensable {
+public class Depense {
     private final double montant;
     private final Categorie categorie;
 
